@@ -2,7 +2,7 @@
 
 **Independent Researcher | Economics & Artificial Intelligence**
 
-[Website](https://www.emonchowdhury.com) · [LinkedIn](https://www.linkedin.com/in/c-emon72/) · [ORCID](https://orcid.org/0009-0009-8757-275X)
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=VefG9kYAAAAJ) · [Website](https://www.emonchowdhury.com) · [LinkedIn](https://www.linkedin.com/in/c-emon72/) ·
 
 Based in Dhaka, Bangladesh.
 
